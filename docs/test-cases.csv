@@ -1,0 +1,2 @@
+ID,Title,Steps,Expected,Actual,Result
+TC-000,Product count matches database,"1. Open Products page 2. Read total in paginator (1 – 5 of N) 3. Run sql/00_first_check.sql",UI total equals SQL count,UI 81 / SQL 81,Pass
